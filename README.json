@@ -68,10 +68,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2024-12-17T17:30:35Z",
-            "open_issues": 369,
+            "open_issues": 372,
             "owner": "httpie",
             "repo": "cli",
-            "stars": 38758,
+            "stars": 38766,
             "topics": [
               "api",
               "api-client",
@@ -113,7 +113,7 @@
             "open_issues": 9,
             "owner": "reorx",
             "repo": "httpstat",
-            "stars": 6223,
+            "stars": 6222,
             "topics": [
               "cli",
               "curl",
@@ -140,7 +140,7 @@
             "open_issues": 42,
             "owner": "asciimoo",
             "repo": "wuzz",
-            "stars": 10746,
+            "stars": 10745,
             "topics": [
               "cli",
               "curl",
@@ -169,7 +169,7 @@
             "open_issues": 159,
             "owner": "vi",
             "repo": "websocat",
-            "stars": 8761,
+            "stars": 8765,
             "topics": [
               "cli",
               "command-line",
@@ -267,11 +267,11 @@
             "id": 184341774,
             "language": "Rust",
             "license": null,
-            "last_commit": "2026-11-27T18:41:48Z",
-            "open_issues": 202,
+            "last_commit": "2026-11-28T11:19:58Z",
+            "open_issues": 201,
             "owner": "cloud-hypervisor",
             "repo": "cloud-hypervisor",
-            "stars": 6591,
+            "stars": 6593,
             "topics": [
               "cloud-workloads",
               "kvm",
@@ -335,7 +335,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:52:50.696Z",
+    "last_updated": "2026-11-28T17:28:56.729Z",
     "original_repository_info": {
       "archived": false,
       "description": " A Networking Guide for getting started with basic/core network components such as wired and wireless network design, configuration, hardware, protocols, security, backup, recovery, and virtualization.",
