@@ -68,10 +68,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2024-12-17T17:30:35Z",
-            "open_issues": 372,
+            "open_issues": 371,
             "owner": "httpie",
             "repo": "cli",
-            "stars": 38766,
+            "stars": 38773,
             "topics": [
               "api",
               "api-client",
@@ -113,7 +113,7 @@
             "open_issues": 9,
             "owner": "reorx",
             "repo": "httpstat",
-            "stars": 6222,
+            "stars": 6223,
             "topics": [
               "cli",
               "curl",
@@ -140,7 +140,7 @@
             "open_issues": 42,
             "owner": "asciimoo",
             "repo": "wuzz",
-            "stars": 10745,
+            "stars": 10746,
             "topics": [
               "cli",
               "curl",
@@ -169,7 +169,7 @@
             "open_issues": 159,
             "owner": "vi",
             "repo": "websocat",
-            "stars": 8765,
+            "stars": 8764,
             "topics": [
               "cli",
               "command-line",
@@ -205,10 +205,10 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-09-04T16:57:01Z",
-            "open_issues": 177,
+            "open_issues": 178,
             "owner": "virt-manager",
             "repo": "virt-manager",
-            "stars": 3318,
+            "stars": 3320,
             "topics": []
           },
           "first_seen": "2026-08-28T20:49:15.453Z"
@@ -268,10 +268,10 @@
             "language": "Rust",
             "license": null,
             "last_commit": "2026-11-28T11:19:58Z",
-            "open_issues": 201,
+            "open_issues": 203,
             "owner": "cloud-hypervisor",
             "repo": "cloud-hypervisor",
-            "stars": 6593,
+            "stars": 6597,
             "topics": [
               "cloud-workloads",
               "kvm",
@@ -297,7 +297,7 @@
             "open_issues": 4,
             "owner": "xen-project",
             "repo": "xen",
-            "stars": 864,
+            "stars": 865,
             "topics": []
           },
           "first_seen": "2026-08-28T20:49:15.453Z"
@@ -318,7 +318,7 @@
             "open_issues": 328,
             "owner": "ganeti",
             "repo": "ganeti",
-            "stars": 590,
+            "stars": 589,
             "topics": [
               "haskell",
               "kvm",
@@ -335,7 +335,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:28:56.729Z",
+    "last_updated": "2026-11-29T17:42:59.351Z",
     "original_repository_info": {
       "archived": false,
       "description": " A Networking Guide for getting started with basic/core network components such as wired and wireless network design, configuration, hardware, protocols, security, backup, recovery, and virtualization.",
