@@ -15,7 +15,7 @@
             "id": 104416990,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-12-02T01:03:41Z",
+            "last_commit": "2026-12-02T07:44:44Z",
             "open_issues": 14,
             "owner": "curl",
             "repo": "curl-fuzzer",
@@ -71,7 +71,7 @@
             "open_issues": 374,
             "owner": "httpie",
             "repo": "cli",
-            "stars": 38791,
+            "stars": 38811,
             "topics": [
               "api",
               "api-client",
@@ -140,7 +140,7 @@
             "open_issues": 42,
             "owner": "asciimoo",
             "repo": "wuzz",
-            "stars": 10760,
+            "stars": 10763,
             "topics": [
               "cli",
               "curl",
@@ -166,10 +166,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-26T19:10:24Z",
-            "open_issues": 159,
+            "open_issues": 158,
             "owner": "vi",
             "repo": "websocat",
-            "stars": 8765,
+            "stars": 8766,
             "topics": [
               "cli",
               "command-line",
@@ -267,11 +267,11 @@
             "id": 184341774,
             "language": "Rust",
             "license": null,
-            "last_commit": "2026-12-01T17:29:29Z",
-            "open_issues": 202,
+            "last_commit": "2026-12-03T11:14:10Z",
+            "open_issues": 200,
             "owner": "cloud-hypervisor",
             "repo": "cloud-hypervisor",
-            "stars": 6605,
+            "stars": 6611,
             "topics": [
               "cloud-workloads",
               "kvm",
@@ -293,7 +293,7 @@
             "id": 51007072,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T15:19:57Z",
+            "last_commit": "2026-12-03T11:15:56Z",
             "open_issues": 4,
             "owner": "xen-project",
             "repo": "xen",
@@ -335,7 +335,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:47:43.009Z",
+    "last_updated": "2026-12-03T11:23:15.784Z",
     "original_repository_info": {
       "archived": false,
       "description": " A Networking Guide for getting started with basic/core network components such as wired and wireless network design, configuration, hardware, protocols, security, backup, recovery, and virtualization.",
